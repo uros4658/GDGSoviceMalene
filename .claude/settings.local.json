@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Bash(python -c \"from app.main import app; print\\('Import OK'\\)\")",
+      "Bash(python -c ' *)",
+      "PowerShell(Start-Process -NoNewWindow -FilePath python -ArgumentList \"-m\",\"uvicorn\",\"app.main:app\",\"--host\",\"0.0.0.0\",\"--port\",\"8000\" -WorkingDirectory \"C:\\\\ProjekatProg\\\\2026HakatonFamnit\\\\backend\"; Start-Sleep -Seconds 3; Invoke-RestMethod http://localhost:8000/health)",
+      "PowerShell(Get-Process *)",
+      "WebFetch(domain:overpass-api.de)"
+    ]
+  }
+}

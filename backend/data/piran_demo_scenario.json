@@ -1,0 +1,74 @@
+{
+  "scenarioId": "piran-demo-v1",
+  "name": "Piran / Strunjan Bay",
+  "center": { "lat": 45.508, "lon": 13.575 },
+  "bayBoundary": [
+    { "lat": 45.514, "lon": 13.567 },
+    { "lat": 45.514, "lon": 13.582 },
+    { "lat": 45.512, "lon": 13.586 },
+    { "lat": 45.505, "lon": 13.585 },
+    { "lat": 45.501, "lon": 13.580 },
+    { "lat": 45.500, "lon": 13.570 },
+    { "lat": 45.503, "lon": 13.564 },
+    { "lat": 45.510, "lon": 13.563 }
+  ],
+  "sandPatches": [
+    {
+      "id": "sand-1",
+      "polygon": [
+        { "lat": 45.510, "lon": 13.571 },
+        { "lat": 45.511, "lon": 13.575 },
+        { "lat": 45.509, "lon": 13.577 },
+        { "lat": 45.508, "lon": 13.573 }
+      ],
+      "avgDepthM": 5.0,
+      "bottomType": "sand"
+    },
+    {
+      "id": "sand-2",
+      "polygon": [
+        { "lat": 45.506, "lon": 13.576 },
+        { "lat": 45.507, "lon": 13.580 },
+        { "lat": 45.505, "lon": 13.581 },
+        { "lat": 45.504, "lon": 13.577 }
+      ],
+      "avgDepthM": 7.0,
+      "bottomType": "sand"
+    }
+  ],
+  "posidoniaZones": [
+    {
+      "id": "posidonia-1",
+      "polygon": [
+        { "lat": 45.512, "lon": 13.568 },
+        { "lat": 45.513, "lon": 13.572 },
+        { "lat": 45.511, "lon": 13.573 },
+        { "lat": 45.510, "lon": 13.569 }
+      ]
+    }
+  ],
+  "existingVessels": [
+    {
+      "id": "ais-vessel-1",
+      "name": "SV Adriatic Wind",
+      "position": { "lat": 45.509, "lon": 13.574 },
+      "lengthM": 12.0,
+      "chainLengthM": 25.0,
+      "safetyBufferM": 5.0
+    }
+  ],
+  "wind": {
+    "currentDirection": 225,
+    "currentSpeedKts": 8,
+    "forecast": {
+      "boraRisk": "moderate",
+      "shiftDirection": 45,
+      "shiftSpeedKts": 25
+    }
+  },
+  "defaults": {
+    "minDepthM": 3.0,
+    "maxDepthM": 15.0,
+    "safetyBufferM": 5.0
+  }
+}
